@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Games</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0d1117; color: #fff;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      min-height: 100vh; padding: 20px; text-align: center;
+    }
+    .icon { font-size: 80px; margin-bottom: 20px; }
+    h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+    .sub { color: #8b949e; font-size: 16px; margin-bottom: 40px; }
+    .games { display: flex; gap: 16px; justify-content: center; margin-bottom: 40px; flex-wrap: wrap; }
+    .game { background: #161b22; border: 1px solid #30363d; border-radius: 12px;
+            padding: 12px 20px; font-size: 14px; color: #c9d1d9; }
+    .btn {
+      display: block; width: 240px; padding: 16px;
+      border-radius: 14px; text-decoration: none;
+      font-weight: 600; font-size: 16px; margin: 10px auto;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.85; }
+    .ios     { background: #0071e3; color: #fff; }
+    .android { background: #01875f; color: #fff; }
+    .redirect { color: #8b949e; font-size: 13px; margin-top: 32px; }
+  </style>
+  <script>
+    window.onload = function () {
+      var ua = navigator.userAgent;
+      if (/iPhone|iPad|iPod/i.test(ua)) {
+        window.location.replace('https://apps.apple.com/app/id6777475919');
+      } else if (/Android/i.test(ua)) {
+        window.location.replace('https://play.google.com/store/apps/details?id=best.app.pocketgames');
+      }
+    };
+  </script>
+</head>
+<body>
+  <div class="icon">🎮</div>
+  <h1>Pocket Games</h1>
+  <p class="sub">Classic board games on your phone — free!</p>
+
+  <div class="games">
+    <div class="game">♟ Chess</div>
+    <div class="game">🐍 Snake &amp; Ladder</div>
+    <div class="game">♠ Callbreak</div>
+  </div>
+
+  <a class="btn ios"     href="https://apps.apple.com/app/id6777475919">
+    Download on App Store
+  </a>
+  <a class="btn android" href="https://play.google.com/store/apps/details?id=best.app.pocketgames">
+    Get it on Play Store
+  </a>
+
+  <p class="redirect">On mobile? You'll be redirected automatically.</p>
+</body>
+</html>
